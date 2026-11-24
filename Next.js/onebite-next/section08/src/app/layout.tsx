@@ -1,7 +1,7 @@
 import Link from "next/link";
 import style from "./layout.module.css";
 import { BookData } from "@/types";
-import "react-loading-skeleton/dist/skeleton.css";
+import { ReactNode } from "react";
 
 async function Footer() {
   const response = await fetch(
@@ -25,7 +25,8 @@ async function Footer() {
 
 export default function RootLayout({
   children,
-}: Readonly<{ children: React.ReactNode }>) {
+  modal,
+}: Readonly<{ children: React.ReactNode; modal: ReactNode }>) {
   return (
     <html lang="ko">
       <body>
@@ -36,6 +37,8 @@ export default function RootLayout({
           <main>{children}</main>
           <Footer />
         </div>
+        {modal}
+        <div id="modal-root"></div>
       </body>
     </html>
   );

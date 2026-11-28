@@ -1,0 +1,16 @@
+{
+  "name": "ts-basic-codeit",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node main.js"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
